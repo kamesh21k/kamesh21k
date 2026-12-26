@@ -1,30 +1,11 @@
-## Hi there 👋
-
-<!--
-**kamesh21k/kamesh21k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 <!-- ===== THEME-AWARE HERO BANNER ===== -->
-<!-- GitHub automatically shows dark.svg in dark mode and light.svg in light mode -->
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kamesh21k/kamesh21k/main/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kamesh21k/kamesh21k/main/light.svg">
-  <img alt="Kamesh" src="https://raw.githubusercontent.com/kamesh21k/kamesh21k/main/light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kamesh21k/kamesh21k/main/dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kamesh21k/kamesh21k/main/light.svg" />
+  <img alt="Kamesh" src="https://raw.githubusercontent.com/kamesh21k/kamesh21k/main/light.svg" width="100%" />
 </picture>
 
 <!-- ===== GITHUB STATS ===== -->
-
 <div align="center">
 
 <!-- Streak — full width -->
@@ -35,40 +16,34 @@ Here are some ideas to get you started:
 
 <br/>
 
-<!-- Stats + Top languages — side by side -->
+<!-- Stats + Top languages — reliable public host -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kamesh21k&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=94A3B8&bg_color=0A101F&card_width=500" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=kamesh21k&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=0891B2&icon_color=7C3AED&text_color=0F172A&bg_color=FFFFFF&card_width=500" alt="Kamesh's GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kamesh21k&theme=tokyonight" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kamesh21k&theme=default" alt="Kamesh's GitHub stats" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kamesh21k&layout=compact&langs_count=8&hide_border=true&title_color=22D3EE&text_color=94A3B8&bg_color=0A101F&card_width=500" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamesh21k&layout=compact&langs_count=8&hide_border=true&title_color=0891B2&text_color=0F172A&bg_color=FFFFFF&card_width=500" alt="Top languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kamesh21k&theme=tokyonight" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kamesh21k&theme=default" alt="Top languages" />
+</picture>
+
+<br/>
+
+<!-- Live Contribution Graph (zero-setup replacement for the Actions snake) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=kamesh21k&bg_color=0A101F&color=94A3B8&line=22D3EE&point=A78BFA&area=true&area_color=10B981&hide_border=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kamesh21k&bg_color=FFFFFF&color=475569&line=0891B2&point=7C3AED&area=true&area_color=059669&hide_border=true" alt="Contribution Graph" />
 </picture>
 
 </div>
 
-<!-- ===== CONTRIBUTION SNAKE ===== -->
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kamesh21k/kamesh21k/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kamesh21k/kamesh21k/output/snake-light.svg" />
-  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/kamesh21k/kamesh21k/output/snake-light.svg" />
-</picture>
-
-</div>
-
-<!-- ===== END SNAKE ===== -->
-<br/>
 <br/>
 
-<!-- ===== PROJECTS PANEL (auto-generated from projects.json) ===== -->
+<!-- ===== PROJECTS PANEL (THEME-AWARE, DIRECT FROM MAIN BRANCH) ===== -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kamesh21k/kamesh21k/projects/projects.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kamesh21k/kamesh21k/projects/projects-light.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/kamesh21k/kamesh21k/projects/projects.svg" alt="Projects" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kamesh21k/kamesh21k/main/projects.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kamesh21k/kamesh21k/main/projects-light.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/kamesh21k/kamesh21k/main/projects.svg" alt="Projects" />
 </picture>
 </div>
 
@@ -91,7 +66,5 @@ Here are some ideas to get you started:
 <a href="mailto:your.email@example.com">
   <img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F" alt="Email" />
 </a>
-&nbsp;&nbsp;
-</div>
 
-<!-- ===== END SOCIAL BADGES ===== -->
+</div>
