@@ -1,0 +1,46 @@
+[
+  {
+    "name": "NetScanner",
+    "repo": "kamesh21k/net-scanner",
+    "logo": "",
+    "description": "Automated port scanning, banner grabbing, and CVE lookup script for fast recon",
+    "tags": [
+      "Python",
+      "Nmap",
+      "Recon"
+    ]
+  },
+  {
+    "name": "OWASP Labs & CTFs",
+    "repo": "kamesh21k/ctf-writeups",
+    "logo": "",
+    "description": "Web application security labs (SQLi, XSS, IDOR) and TryHackMe / HTB walkthroughs",
+    "tags": [
+      "Burp Suite",
+      "OWASP",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Home SOC SIEM",
+    "repo": "kamesh21k/home-soc-lab",
+    "logo": "",
+    "description": "Log ingestion, alert correlation rules, and brute-force traffic detection lab",
+    "tags": [
+      "Splunk",
+      "Wireshark",
+      "SIEM"
+    ]
+  },
+  {
+    "name": "SecOps Toolkit",
+    "repo": "kamesh21k/secops-scripts",
+    "logo": "",
+    "description": "CLI utilities for log parsing, hash verification, and automated defense workflows",
+    "tags": [
+      "Python",
+      "Bash",
+      "Kali"
+    ]
+  }
+]

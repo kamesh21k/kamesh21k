@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Kamesh — profile.sh --live">
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7C3AED"><animate attributeName="stop-color" values="#7C3AED;#22D3EE;#10B981;#7C3AED" dur="10s" repeatCount="indefinite"/></stop>
+    <stop offset="0.5" stop-color="#22D3EE"><animate attributeName="stop-color" values="#22D3EE;#10B981;#7C3AED;#22D3EE" dur="10s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#10B981"><animate attributeName="stop-color" values="#10B981;#7C3AED;#22D3EE;#10B981" dur="10s" repeatCount="indefinite"/></stop>
+  </linearGradient>
+  <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0A101F"/>
+    <stop offset="1" stop-color="#0C1426"/>
+  </linearGradient>
+  <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="cyberGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(34,211,238,0.08)" stroke-width="1"/>
+  </pattern>
+  <filter id="glow8" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="glow3" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="txtGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="0.9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="winClip"><rect x="2" y="2" width="1176" height="606" rx="18"/></clipPath>
+  <clipPath id="vmapClip"><rect x="36" y="84" width="400" height="492" rx="10"/></clipPath>
+</defs>
+
+<rect x="2" y="2" width="1176" height="606" rx="18" fill="#070B16"/>
+<g clip-path="url(#winClip)">
+  <rect x="2" y="2" width="1176" height="606" fill="url(#panelGrad)"/>
+  <rect x="2" y="2" width="1176" height="46" fill="#0B1222"/>
+  <line x1="2" y1="48" x2="1178" y2="48" stroke="rgba(255,255,255,0.10)"/>
+  <circle cx="30" cy="25" r="5.5" fill="#ff5f56"/>
+  <circle cx="50" cy="25" r="5.5" fill="#ffbd2e"/>
+  <circle cx="70" cy="25" r="5.5" fill="#27c93f"/>
+  <text x="590" y="29" text-anchor="middle" font-size="12" fill="#94A3B8">root@kamesh21k - % ./profile.sh --live</text>
+
+  <!-- LEFT PANEL: VISUAL.MAP (Cybersecurity Defense Radar) -->
+  <text x="38" y="74" font-size="10" letter-spacing="3" fill="#475569">SEC.RADAR</text>
+  <rect x="36" y="84" width="400" height="492" rx="10" fill="none" stroke="#22D3EE" stroke-width="2" opacity="0.45" filter="url(#glow3)"/>
+  <rect x="36" y="84" width="400" height="492" rx="10" fill="#0A101F" stroke="rgba(34,211,238,0.35)"/>
+
+  <g clip-path="url(#vmapClip)">
+    <rect x="36" y="84" width="400" height="492" fill="url(#cyberGrid)"/>
+
+    <!-- Radar rings -->
+    <g transform="translate(236, 268)">
+      <circle r="138" fill="none" stroke="rgba(34,211,238,0.22)" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle r="102" fill="none" stroke="rgba(34,211,238,0.22)" stroke-width="1"/>
+      <circle r="66" fill="none" stroke="rgba(34,211,238,0.22)" stroke-width="1" stroke-dasharray="2 4"/>
+      <line x1="-150" y1="0" x2="150" y2="0" stroke="rgba(34,211,238,0.08)" stroke-width="1"/>
+      <line x1="0" y1="-150" x2="0" y2="150" stroke="rgba(34,211,238,0.08)" stroke-width="1"/>
+
+      <!-- Rotating radar sweep -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+        <path d="M 0 0 L 0 -138 A 138 138 0 0 1 97.6 -97.6 Z" fill="url(#sweepGrad)"/>
+        <line x1="0" y1="0" x2="0" y2="-138" stroke="#22D3EE" stroke-width="1.5" opacity="0.8"/>
+      </g>
+
+      <!-- Expanding sonar pulse -->
+      <circle r="24" fill="none" stroke="#10B981" stroke-width="1.5" opacity="0">
+        <animate attributeName="r" values="28;138" dur="3.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Orbiting security nodes -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="22s" repeatCount="indefinite"/>
+        <circle cx="102" cy="0" r="4" fill="#A78BFA"/>
+        <circle cx="-72" cy="-72" r="3.5" fill="#22D3EE"/>
+        <circle cx="-50" cy="88" r="3.5" fill="#10B981"/>
+      </g>
+
+      <!-- Center Shield Emblem -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="4.5s" repeatCount="indefinite"/>
+        <path d="M 0 -52 L 42 -36 V -2 C 42 26 24 47 0 56 C -24 47 -42 26 -42 -2 V -36 Z" fill="#0D162B" stroke="url(#accent)" stroke-width="2.2"/>
+        <path d="M 0 -40 L 31 -28 V -2 C 31 19 17 35 0 43 C -17 35 -31 19 -31 -2 V -28 Z" fill="rgba(16,185,129,0.08)" stroke="rgba(34,211,238,0.35)" stroke-width="1"/>
+        <!-- Padlock icon inside shield -->
+        <rect x="-11" y="-2" width="22" height="17" rx="3" fill="none" stroke="#22D3EE" stroke-width="2"/>
+        <path d="M -6 -2 V -9 A 6 6 0 0 1 6 -9 V -2" fill="none" stroke="#22D3EE" stroke-width="2"/>
+        <circle cx="0" cy="6" r="2.2" fill="#10B981">
+          <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+    </g>
+
+    <!-- Bottom Terminal Telemetry inside left frame -->
+    <g transform="translate(56, 442)">
+      <rect width="360" height="114" rx="8" fill="#0D162B" stroke="rgba(34,211,238,0.35)" stroke-width="1"/>
+      <text x="14" y="22" font-size="10.5" fill="#22D3EE">$ nmap -sV --script vuln target</text>
+      <text x="14" y="42" font-size="10.5" fill="#94A3B8">[OK] 443/tcp  open  https-tls1.3</text>
+      <text x="14" y="60" font-size="10.5" fill="#94A3B8">[OK] firewall active • zero-trust</text>
+      <text x="14" y="78" font-size="10.5" fill="#10B981">[PASS] perimeter hardened</text>
+      <text x="14" y="98" font-size="10.5" fill="#A78BFA">&gt; watching logs... <tspan fill="#22D3EE">&#9608;<animate attributeName="fill-opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+    </g>
+
+    <!-- Subtle horizontal scanline -->
+    <rect x="36" y="84" width="400" height="2" fill="url(#accent)" opacity="0.35">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 490" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Corner Brackets on Left Panel -->
+  <path d="M 50 84 L 36 84 L 36 98" fill="none" stroke="#22D3EE" stroke-width="2" opacity="0.8"/>
+  <path d="M 422 84 L 436 84 L 436 98" fill="none" stroke="#22D3EE" stroke-width="2" opacity="0.8"/>
+  <path d="M 50 576 L 36 576 L 36 562" fill="none" stroke="#22D3EE" stroke-width="2" opacity="0.8"/>
+  <path d="M 422 576 L 436 576 L 436 562" fill="none" stroke="#22D3EE" stroke-width="2" opacity="0.8"/>
+
+  <!-- RIGHT PANEL: SYSTEM.INFO -->
+  <text x="470" y="106" font-size="13" letter-spacing="2" fill="#22D3EE" filter="url(#txtGlow)">SYSTEM.INFO</text>
+  <line x1="566" y1="102" x2="1061" y2="102" stroke="rgba(255,255,255,0.10)"/>
+  <text x="1125" y="106" text-anchor="end" font-size="12" fill="#F87171" font-weight="700"><tspan>&#9679;</tspan> LIVE<animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></text>
+
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.6s" fill="freeze"/>
+    <rect x="470" y="122" width="198" height="20" rx="4" fill="#4C1D95"/>
+    <text x="479" y="136" font-size="14" font-weight="700" fill="#E9D5FF">kamesh21k@sec-ops</text>
+    <line x1="678" y1="130" x2="1125" y2="130" stroke="rgba(255,255,255,0.10)"/>
+  </g>
+
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.90s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="0.90s" fill="freeze"/><text x="470" y="162" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">Subject </tspan><tspan fill="rgba(148,163,184,0.35)">...........................................................</tspan><tspan fill="#F8FAFC" font-weight="600"> Kamesh</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.02s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="1.02s" fill="freeze"/><text x="470" y="185" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">Role </tspan><tspan fill="rgba(148,163,184,0.35)">...............................................</tspan><tspan fill="#F8FAFC" font-weight="600"> Cybersecurity Analyst</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.14s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="1.14s" fill="freeze"/><text x="470" y="208" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">Focus </tspan><tspan fill="rgba(148,163,184,0.35)">.......................................</tspan><tspan fill="#F8FAFC" font-weight="600"> VAPT, Web &amp; Network Security</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.26s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="1.26s" fill="freeze"/><text x="470" y="231" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">OS </tspan><tspan fill="rgba(148,163,184,0.35)">....................................................</tspan><tspan fill="#F8FAFC" font-weight="600"> Kali Linux, Ubuntu</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.38s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="1.38s" fill="freeze"/><text x="470" y="254" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">Status </tspan><tspan fill="rgba(148,163,184,0.35)">....................................</tspan><tspan fill="#F8FAFC" font-weight="600"> Hunting + Hardening + Learning</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.50s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="1.50s" fill="freeze"/><text x="470" y="277" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">ToolChain </tspan><tspan fill="rgba(148,163,184,0.35)">........................</tspan><tspan fill="#F8FAFC" font-weight="600"> Burp Suite, Wireshark, Nmap, Metasploit</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.72s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="1.72s" fill="freeze"/><text x="470" y="308" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">Core.Lang </tspan><tspan fill="rgba(148,163,184,0.35)">...........................................</tspan><tspan fill="#F8FAFC" font-weight="600"> Python, Bash, SQL, C</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.84s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="1.84s" fill="freeze"/><text x="470" y="331" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">Core.Offense </tspan><tspan fill="rgba(148,163,184,0.35)">.............................</tspan><tspan fill="#F8FAFC" font-weight="600"> OWASP Top 10, Recon, Pentesting</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.96s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="1.96s" fill="freeze"/><text x="470" y="354" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">Core.Defense </tspan><tspan fill="rgba(148,163,184,0.35)">..............................</tspan><tspan fill="#F8FAFC" font-weight="600"> SIEM, Splunk, Threat Detection</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.08s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="2.08s" fill="freeze"/><text x="470" y="377" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">Core.Network </tspan><tspan fill="rgba(148,163,184,0.35)">..........................</tspan><tspan fill="#F8FAFC" font-weight="600"> TCP/IP, Firewalls, Packet Analysis</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.20s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="2.20s" fill="freeze"/><text x="470" y="400" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">Core.Infra </tspan><tspan fill="rgba(148,163,184,0.35)">............................</tspan><tspan fill="#F8FAFC" font-weight="600"> Linux, Docker, Git, Cloud Security</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.42s" fill="freeze"/><text x="470" y="431" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#94A3B8">- Contact </tspan><tspan fill="rgba(148,163,184,0.35)">---------------------------------------------------------------------</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.54s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="2.54s" fill="freeze"/><text x="470" y="454" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">Grid.GitHub </tspan><tspan fill="rgba(148,163,184,0.35)">...................................................</tspan><tspan fill="#F8FAFC" font-weight="600"> @kamesh21k</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.66s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="2.66s" fill="freeze"/><text x="470" y="477" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">Grid.LinkedIn </tspan><tspan fill="rgba(148,163,184,0.35)">..................................</tspan><tspan fill="#F8FAFC" font-weight="600"> linkedin.com/in/kameshk21</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.78s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="2.78s" fill="freeze"/><text x="470" y="500" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">Grid.Labs </tspan><tspan fill="rgba(148,163,184,0.35)">.......................................</tspan><tspan fill="#F8FAFC" font-weight="600"> TryHackMe / Hack The Box</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.90s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="2.90s" fill="freeze"/><text x="470" y="523" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">Grid.Mail </tspan><tspan fill="rgba(148,163,184,0.35)">.........................................</tspan><tspan fill="#F8FAFC" font-weight="600"> your.email@example.com</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="3.02s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-8 0;0 0" dur="0.4s" begin="3.02s" fill="freeze"/><text x="470" y="546" font-size="14" textLength="655" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#22D3EE">Grid.Status </tspan><tspan fill="rgba(148,163,184,0.35)">.......................................</tspan><tspan fill="#F8FAFC" font-weight="600"> Open to Security Roles</tspan></text></g>
+
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="3.34s" fill="freeze"/>
+    <text x="470" y="577" font-size="14" fill="#94A3B8">&#9656; More about me &amp; security labs below in README &#8595; <tspan fill="#22D3EE">&#9608;<animate attributeName="fill-opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+  </g>
+</g>
+
+<!-- Outer Animated Neon Border -->
+<rect x="3" y="3" width="1174" height="604" rx="17" fill="none" stroke="url(#accent)" stroke-width="3" opacity="0.55" filter="url(#glow8)"/>
+<rect x="3" y="3" width="1174" height="604" rx="17" fill="none" stroke="url(#accent)" stroke-width="1.6"/>
+</svg>
